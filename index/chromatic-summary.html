@@ -1,0 +1,108 @@
+<html>
+  <head>
+    <title> Anish Chedalavada's Professional Website </title>
+    <script type="text/javascript"
+      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="gvkAwMfn64uyWEwTp1eC5opRQ_fWeEMd8VNHOQ8_NqU" />
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+
+
+<body>
+
+
+<center><h2>Anish Chedalavada's Homepage</h2></center>
+
+
+<div class="topnav" id="myTopNav">
+  <ul>
+    <li> <a href=../index.html>About Me</a> </li>
+    <li><a href=../publications.html>Publications</a> </li>
+    <li> <a href=../teaching.html>Teaching</a> </li>
+    <li> <a href=../notes.html>Notes & Expository Writing</a> </li>
+    <li> <a href=#> Blog (Under Construction) </a></li>
+  </ul>
+</div>
+
+  <a href=../index.html>Return to About Me</a>
+  <br>
+  <br>
+  <b><i>Chromatic homotopy theory</i></b> studies the way in which the geometry of <a href=https://ncatlab.org/nlab/show/formal+group>formal groups</a> controls cohomology theories, and thereby controls the cohomological behaviour of spaces (really, of <a href=https://ncatlab.org/nlab/show/finite+spectrum>finite spectra</a>). Some resources to get you started reading about this:
+  <ul>
+    <li> For an introduction to these ideas, try the first lecture in <a href=https://www.kurims.kyoto-u.ac.jp/~piotr/252y_notes.pdf>these course notes</a> of Pstrągowski. </li>
+    <li> For independent reading, try a mix of <a href=https://people.math.harvard.edu/~lurie/252x.html>Lurie's 252x course notes</a>, <a href=https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/coctalos.pdf>COCTALOS</a>, and the course notes above. If you're interested in reading with me, this is where I'd have you start.
+   <li> For an account of the Ravenel conjectures, try <a href=https://sanathdevalapurkar.github.io/files/iap-2018.pdf>these notes of Devulapurkar</a>.
+  </ul>
+
+  
+  Many of the techniques that inform the chromatic approach to homotopy theory and the nilpotence theorem have been generalized in a few different directions. Here are some of the perspectives I am interested in:
+  <ol>
+    <li> <a href="#chrom+and+tt"> Chromatic homotopy theory and tensor-triangular geometry </a> </li>
+    <li> <a href="#chrom+and+k"> Chromatic homotopy theory and algebraic K-theory </a> </li>
+  </ol>
+  <br>
+  
+<hr>  
+  <h3 id="chrom+and+tt">Chromatic homotopy theory and tensor-triangular geometry</h3>
+
+  The connection between the <i>moduli stack of formal groups</i> and finite spectra actually formed the original impetus for the development of tensor-triangular geometry <a href="#footnote-1">[1]</a>. As a source of interesting tensor-triangular phenomena in general, the category of finite spectra and the chromatic perspective on it prove absolutely invaluable. I've collected some extremely interesting and influential examples <a href="#examples+chrom+and+tt">below</a> to illustrate the same.
+
+  <p> I am interested in exploring how methods from chromatic homotopy theory can be generalized to other tt-categories. You can find a sampling below.</p>
+
+
+  <h4 id="sag+and+tt">Spectral algebraic geometry</h4>
+  I am extremely fortunate in that finite spectra are not the only interesting example of chromatic behaviour. Just as finite spectra are controlled by the moduli stack of formal groups, there are examples of tt-categories that are controlled by moduli stacks in general, and whose tt-geometry can be analyzed through this lens. Often, these objects are cooked up "by design" using techniques from <i>Spectral Algebraic Geometry</i>. Here is a quick table of some objects that arise this way:
+<center>
+  <table>
+    <tr>
+      <th> tt-category </th>
+      <th> Moduli object </th>
+    </tr>
+    <tr>
+      <td> Modules over TMF, the \(\mathbb{E}_{\infty}\)-ring of <a href=https://ncatlab.org/nlab/show/topological+modular+form><i>topological modular forms</i></a> </td>
+      <td> \(\mathcal{M}_{\mathrm{ell}}\), the moduli stack of elliptic curves. </td>
+    </tr>
+    <tr>
+      <td> \(\mathrm{Sp}_{K(n)}\) </td>
+      <td> \(\widehat{\mathcal{M}}{}^{=n}_{\mathrm{fg}}\), the <i>formal</i> moduli stack of formal groups with residual height \(n\). </td>
+  </table>
+</center>
+
+In <a href=https://arxiv.org/abs/2510.16964>this paper</a>, I show that such examples also abound naturally! Namely, many naturally occurring tt-categories can be controlled by moduli objects via spectral algebraic geometry, and hence tools from spectral algebraic geometry may be used to access them.
+
+As a proof-of-concept, I am exploring applications of the same to studying question in modular representation theory; in ongoing work, I study the group of <i>torsion-free endotrivial modules</i> using these methods.
+
+  <h4 id="examples+chrom+and+tt">Other important examples of tt-geometric behaviour informed by chromatic phenomena </h4>
+
+  <ul>
+    <li> Balmer's papers on nilpotence theorems and homological residue fields are directly inspired by methods which are deployed in <i>Global Methods</i>.</li>
+    <li> Akhil Mathew's work makes extensive use of the notion of <i>descendability</i>, which synthesizes the work of Ravenel-Hopkins and Hopkins-Palmieri-Smith to connect the notions of descent, convergence of the Adams spectral sequence, and nilpotence <a href="#footnote-2">[2]</a>.</li>
+    <li> Ravenel's telescope conjecture and its tt-geometric incarnation due to Neeman and Krause led to several advances in our understanding of the homological behaviour of tt-categories: compact generation <a href="#footnote-3">[3]</a>, purity, etc.</li>
+  </ul>
+
+  <hr>
+
+    <h3 id="chrom+and+k">Chromatic homotopy theory and algebraic K-theory</h3>
+
+    <p>Algebraic K-theory is an invariant of commutative rings that carries a lot of interesting algebraic and arithmetic information. It turns out to have incredibly interesting connections to chromatic homotopy theory, via a family of observations that might be referred to as <i>Lichtenbaum-Quillen phenomena</i>. I hope to write a more complete introductory account to these ideas here (and Maxime Ramzi is working on an excellent resource for a general audience), but the following papers are a good way to get one off the ground:
+
+    <ul>
+      <li> The last section of <a href=https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/waldhausen2.pdf>this very influential paper of Waldhausen</a>.</li>
+      <li> <a href=https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/Mitchell-LQ.pdf>This wonderful introductory paper of Mitchell</a>.
+      <li> The introduction to <a href=https://arxiv.org/pdf/1606.03328>this very influential paper of Clausen-Mathew-Naumann-Noel</a>.</li>
+    </ul>
+
+    While all of these phenomena occur at height 1, there are analogues that appears at higher heights, observed first in work of Ausoni-Rognes (following an approach to Waldhausen's vision) and conjectured by Rognes. <a href=https://arxiv.org/pdf/2012.00864>This paper of Hahn-Wilson</a> is a good way to acquaint oneself with the general style of theorems that appear. 
+    <p> My interest in this area is rather recent: I was first introduced to this lovely field through the <a href=https://sites.google.com/view/talbotworkshop/past-talbots/talbot-2024>Talbot Workshop</a>, where I spoke about Hahn-Wilson's paper above; the notes from there are a great way to get acquainted with the computational techniques of this area. Shortly afterwards, it was demonstrated by <a href=https://arxiv.org/abs/2310.17459>Burklund-Hahn-Levy-Schlank</a> that Lichtenbaum-Quillen phenomena at higher heights are connected to <i>telescopic</i> localizations of the category of spectra, in a seminal work that disproves the last of Ravenel's conjectures. Since then, I have been extremely interested in the interplay between telescopic localization and algebraic K-theory.</p>
+    <p>  In December of last year, I wrote <a href=https://arxiv.org/abs/2612.24684>a short note</a> that mildly extends BHLS's philosophical insight: it is written for an audience familiar with chromatic homotopy theory, but with no prior knowledge of the material above.</p>
+    <hr>
+    
+  
+<p id="footnote-1" style="font-size: 15px;">[1] The first printed appearance of these ideas comes from Hopkins' <i><a href=hopkins-global-methods.pdf>Global Methods in Homotopy Theory</a></i>, which sketches how the <i>Thick Subcategory Theorem</i> is an instance of a general phenomenon across thick subcategories. Check out the summary page I wrote on <a href=tt-summary>tensor-triangular geometry</a> for some more history on this front.</p>
+<p id="footnote-2" style="font-size: 15px;">[2] This definition is now standard in tt-geometry but has also had lasting impact in algebraic geometry (see the work of Peter Scholze, Lucas Mann, etc. on Six Functor Formalisms, also the more recent work of Mao-Mondal on vanishing of the cotangent complex).</p>
+<p id="footnote-3" style="font-size: 15px;">[3] One could argue that several of Krause's original observations are directly upstream of those made in Efimov's first paper on localizing invariants of <i>dualizable categories</i>. Indeed, the failure of the telescope conjecture as a failure of compact generation <i>is</i> the failure of naturally occuring dualizable categories to be compact generated. The nature of this failure, and the ensuing characterizations of the non-compactly generated categories which appear, already appear in Krause's work. </p>
+
+</body>
+</html>
