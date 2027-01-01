@@ -4,6 +4,16 @@ body {
     margin: 20px;
 }
 
+a {
+    color: #0C3B0C;
+    text-decoration: none;
+    background-color: #EAFBEA;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
 div.tablecontainer {
     overflow-x: auto;
 }
@@ -54,6 +64,7 @@ tr:nth-child(even) {
     color: #156315;
     font-size: 18px;
     text-decoration: none;
+    background-color: white;
 }
 
 .topnav li a:hover {
@@ -129,3 +140,4 @@ ul.ss li{
 	width: 90%;
     }
 }
+
